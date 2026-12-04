@@ -1,7 +1,7 @@
 url: $API_SHARD_ENDPOINT/0
-status: up
-code: 200
-responseTime: 235
-lastUpdated: 2026-12-03T22:01:44.052Z
+status: down
+code: 521
+responseTime: 78
+lastUpdated: 2026-12-04T01:13:10.084Z
 startTime: 2023-08-29T16:06:37.198Z
 generator: Upptime <https://github.com/upptime/upptime>
